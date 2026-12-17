@@ -4,14 +4,14 @@ use Rector\Config\RectorConfig;
 
 return RectorConfig::configure()
     ->withPaths([
-        __DIR__ . '/src',
+        __DIR__ . '/generator',
+        __DIR__ . '/tests',
     ])
     ->withPreparedSets(
         deadCode: true,
         codeQuality: true,
         typeDeclarations: true,
         privatization: true,
-        earlyReturn: true,
-        strictBooleans: true,
+        codingStyle: true,
     )
-    ->withPhpSets();
+    ->withPhpSets(php82: true);

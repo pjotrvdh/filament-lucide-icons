@@ -1,0 +1,28 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Composer\InstalledVersions;
+use Pjotrvdh\FilamentLucideIcons\Generator\EnumGenerator;
+
+require __DIR__ . '/../vendor/autoload.php';
+
+$package = 'mallardduck/blade-lucide-icons';
+$installPath = InstalledVersions::isInstalled($package) ? InstalledVersions::getInstallPath($package) : null;
+$version = InstalledVersions::isInstalled($package) ? InstalledVersions::getPrettyVersion($package) : null;
+
+if ($installPath === null || $version === null) {
+    fwrite(STDERR, sprintf('%s is not installed, run composer install first.', $package) . PHP_EOL);
+
+    exit(1);
+}
+
+$iconNames = array_map(
+    static fn (string $file): string => basename($file, '.svg'),
+    glob($installPath . '/resources/svg/icons/*.svg') ?: [],
+);
+
+file_put_contents(__DIR__ . '/../src/Enums/LucideIcon.php', EnumGenerator::render($iconNames, $version));
+
+echo sprintf('Wrote %d Lucide icons to src/Enums/LucideIcon.php.', count($iconNames)) . PHP_EOL;
