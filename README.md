@@ -1,10 +1,12 @@
-# Lucide icons for Filament
-
-![Lucide Icons: every Lucide icon as an enum for Filament, always up to date](https://raw.githubusercontent.com/pjotrvdh/filament-lucide-icons/5.x/art/banner.jpg)
-
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/pjotrvdh/filament-lucide-icons.svg?style=flat-square)](https://packagist.org/packages/pjotrvdh/filament-lucide-icons)
-[![Tests](https://img.shields.io/github/actions/workflow/status/pjotrvdh/filament-lucide-icons/tests.yml?branch=5.x&label=tests&style=flat-square)](https://github.com/pjotrvdh/filament-lucide-icons/actions/workflows/tests.yml)
-[![Total Downloads](https://img.shields.io/packagist/dt/pjotrvdh/filament-lucide-icons.svg?style=flat-square)](https://packagist.org/packages/pjotrvdh/filament-lucide-icons)
+<div class="filament-hidden">
+<h1>Lucide icons for Filament</h1>
+<p><img src="https://raw.githubusercontent.com/pjotrvdh/filament-lucide-icons/5.x/art/banner.jpg" alt="Lucide Icons: every Lucide icon as an enum for Filament, always up to date"></p>
+<p>
+<a href="https://packagist.org/packages/pjotrvdh/filament-lucide-icons"><img src="https://img.shields.io/packagist/v/pjotrvdh/filament-lucide-icons.svg?style=flat-square" alt="Latest Version on Packagist"></a>
+<a href="https://github.com/pjotrvdh/filament-lucide-icons/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/pjotrvdh/filament-lucide-icons/tests.yml?branch=5.x&amp;label=tests&amp;style=flat-square" alt="Tests"></a>
+<a href="https://packagist.org/packages/pjotrvdh/filament-lucide-icons"><img src="https://img.shields.io/packagist/dt/pjotrvdh/filament-lucide-icons.svg?style=flat-square" alt="Total Downloads"></a>
+</p>
+</div>
 
 A `LucideIcon` enum with every [Lucide](https://lucide.dev) icon, for use anywhere Filament accepts an icon.
 
