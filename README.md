@@ -1,5 +1,7 @@
 # Lucide icons for Filament
 
+![Lucide Icons: every Lucide icon as an enum for Filament, always up to date](https://raw.githubusercontent.com/pjotrvdh/filament-lucide-icons/5.x/art/banner.jpg)
+
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/pjotrvdh/filament-lucide-icons.svg?style=flat-square)](https://packagist.org/packages/pjotrvdh/filament-lucide-icons)
 [![Tests](https://img.shields.io/github/actions/workflow/status/pjotrvdh/filament-lucide-icons/tests.yml?branch=5.x&label=tests&style=flat-square)](https://github.com/pjotrvdh/filament-lucide-icons/actions/workflows/tests.yml)
 [![Total Downloads](https://img.shields.io/packagist/dt/pjotrvdh/filament-lucide-icons.svg?style=flat-square)](https://packagist.org/packages/pjotrvdh/filament-lucide-icons)
